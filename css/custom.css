@@ -1,0 +1,132 @@
+/* ESTILOS GENERALES */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* BARRA DE NAVEGACIÓN */
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.navbar .nav-link {
+    margin-left: 10px;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #dbeafe;
+}
+
+/* SECCIÓN PRINCIPAL */
+.hero {
+    background: linear-gradient(135deg, #eaf3ff, #ffffff);
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+}
+
+.hero h1 {
+    color: #0d6efd;
+}
+
+.hero img {
+    max-height: 350px;
+    object-fit: contain;
+}
+
+/* SOBRE NOSOTROS */
+.about-box {
+    background-color: #f0f6ff;
+    border-radius: 15px;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* TARJETAS */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* TABLA */
+.table {
+    vertical-align: middle;
+}
+
+.table thead th {
+    padding: 15px;
+}
+
+.table tbody td {
+    padding: 12px;
+}
+
+/* FORMULARIO */
+.form-control {
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+form .btn {
+    min-width: 150px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    margin-top: 0;
+}
+
+footer p {
+    font-size: 0.95rem;
+}
+
+/* BOTÓN FLOTANTE DEL MODAL */
+.btn-modal {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.3rem;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* DISEÑO RESPONSIVO */
+@media (max-width: 767px) {
+    .hero {
+        text-align: center;
+        padding: 40px 0;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero img {
+        max-height: 250px;
+        margin-top: 20px;
+    }
+
+    .navbar .nav-link {
+        margin-left: 0;
+    }
+}

@@ -1,0 +1,42 @@
+// VARIABLES PERSONALIZADAS DE BOOTSTRAP
+
+$primary: #0d6efd;
+$secondary: #6c757d;
+$font-family-base: Arial, Helvetica, sans-serif;
+
+// COLORES DEL TEMA
+
+$theme-colors: (
+    "primary": $primary,
+    "secondary": $secondary,
+    "success": #198754,
+    "danger": #dc3545,
+    "warning": #ffc107,
+    "info": #0dcaf0,
+    "light": #f8f9fa,
+    "dark": #212529
+);
+
+// IMPORTAR BOOTSTRAP
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+// PERSONALIZACIÓN DE LA MARCA
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-size: 1.5rem;
+}
+
+// PERSONALIZACIÓN DE TARJETAS
+
+.card {
+    border-radius: 12px;
+}
+
+// PERSONALIZACIÓN DE BOTONES
+
+.btn {
+    border-radius: 8px;
+}
